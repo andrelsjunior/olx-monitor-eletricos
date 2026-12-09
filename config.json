@@ -1,0 +1,21 @@
+{
+  "timezone": "America/Sao_Paulo",
+  "searchUrl": "https://www.olx.com.br/autos-e-pecas/carros-vans-e-utilitarios/eletrico?sf=1&f=p",
+  "scope": "brasil-particulares-eletricos",
+  "maxPages": 30,
+  "pagesPerCall": 8,
+  "pageDelayMs": 1500,
+  "priorityCities": [
+    "Vila Velha",
+    "Vitória",
+    "Serra",
+    "Cariacica",
+    "Viana",
+    "Guarapari"
+  ],
+  "reportMaxRatio": 0.95,
+  "openingRatio": 0.65,
+  "ceilingRatio": 0.78,
+  "reportMinRatio": 0.5,
+  "mirrorOpenBot": false
+}

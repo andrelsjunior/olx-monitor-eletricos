@@ -1,0 +1,7 @@
+# Dados locais: nunca versionar
+cache-operacional.sqlite*
+entrada/
+output/
+revisoes*.json
+*.bak*
+node_modules/

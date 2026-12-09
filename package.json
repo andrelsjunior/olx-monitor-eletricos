@@ -1,0 +1,10 @@
+{
+  "name": "olx-monitor-eletricos",
+  "private": true,
+  "description": "Monitor diário de carros elétricos de particulares na OLX, com FIPE e potencial de negociação, rodando como agentes do OpenBot.",
+  "scripts": {
+    "test": "node --test monitor.test.mjs workflow.test.mjs regras-atuais.test.mjs negociacao.test.mjs",
+    "processar": "node --no-warnings processar-coleta.mjs",
+    "processar:teste": "node --no-warnings processar-coleta.mjs --teste"
+  }
+}
